@@ -1,5 +1,6 @@
 # gdc-game-blindspot
 1st prize winning project for a  game develpoment  competition conducted by a gdec sctce
+site is live at: https://snxha-mathews.github.io/gdc-game-blindspot/
 Blind Spot
 
 A minimalist 2D echo-location platformer built in HTML5 Canvas, Vanilla JavaScript, and the Web Audio API. **1st Place Winner** in a 24-hour 2nd-year college game development competition.
